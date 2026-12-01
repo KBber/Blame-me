@@ -16,6 +16,41 @@ npx skills add KBber/Blame-me
 npx --yes skills add KBber/Blame-me --agent claude-code --yes
 ```
 
+## 中文客户端安装
+
+先安装 Git，在客户端打开的项目根目录运行对应的一行命令。Windows PowerShell、macOS 和 Linux 终端均可使用。每条命令只安装到当前项目。首次安装后重新打开该项目的会话，发送「用 blame-me 帮我挑刺：……」。
+
+### DSH（DeepSeek Harness）
+
+```sh
+git clone --depth 1 https://github.com/KBber/Blame-me.git .dsh/skills/blame-me
+```
+
+### WorkBuddy
+
+```sh
+git clone --depth 1 https://github.com/KBber/Blame-me.git .workbuddy/skills/blame-me
+```
+
+### MiniMax Code（MCode）
+
+```sh
+git clone --depth 1 https://github.com/KBber/Blame-me.git .minimax/skills/blame-me
+```
+
+### ZCode
+
+```sh
+git clone --depth 1 https://github.com/KBber/Blame-me.git .zcode/skills/blame-me
+```
+
+MiniMax Code 可输入 `/skills blame-me` 检查，ZCode 可在输入框键入 `$` 后查找。参见 [MiniMax Code 技能说明](https://github.com/MiniMax-AI/minimax-code/blob/main/docs/tui-capabilities.md)和 [ZCode 中文文档](https://zcode.z.ai/cn/docs/skill)。
+
+### 豆包工作
+
+[下载 blame-me 技能包](https://raw.githubusercontent.com/KBber/Blame-me/main/downloads/blame-me.zip)，在豆包工作桌面端依次选择「插件·技能·工作台 → 技能 → 添加 → 上传技能」，选择 ZIP 文件，再在已安装技能中查找 `blame-me`。目前未核实可直接完成安装的官方终端命令。参见[使用同一上传入口的接入示例](https://www.bodoudou.com/connect)。
+
+
 ## 快速开始
 
 如需手动安装，将整个 `blame-me` 文件夹复制到客户端的 skills 目录。例如，Claude Code 的个人安装路径为 `~/.claude/skills/blame-me/SKILL.md`。在普通聊天窗口中，也可以打开 [SKILL.md](./SKILL.md)，复制文件开头两行 `---` 分隔符之间的元数据之后的正文，作为新对话的第一条消息。
@@ -29,4 +64,5 @@ npx --yes skills add KBber/Blame-me --agent claude-code --yes
 ## 评审结果
 
 讨论结束后，模型会整理《方案决策共识清单》，记录目标、范围、已选方案、选择理由，以及仍需验证的风险和下一步行动。
+
 
