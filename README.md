@@ -2,9 +2,23 @@
 
 把产品需求、技术架构或项目计划交给模型，每轮讨论一个影响落地的决策。适合在开工前梳理取舍、约束和待验证的假设。本项目改编自 `grill-me`。
 
+## 一键安装
+
+先安装带有 npm 的 Node.js，然后在项目目录中打开终端，运行以下命令并按提示选择客户端：
+
+```sh
+npx skills add KBber/Blame-me
+```
+
+如果使用 Claude Code，可以直接安装到当前项目并跳过交互确认：
+
+```sh
+npx --yes skills add KBber/Blame-me --agent claude-code --yes
+```
+
 ## 快速开始
 
-将整个 `blame-me` 文件夹复制到客户端的 skills 目录。例如，Claude Code 的个人安装路径为 `~/.claude/skills/blame-me/SKILL.md`。在普通聊天窗口中，也可以打开 [SKILL.md](./SKILL.md)，复制文件开头两行 `---` 分隔符之间的元数据之后的正文，作为新对话的第一条消息。
+如需手动安装，将整个 `blame-me` 文件夹复制到客户端的 skills 目录。例如，Claude Code 的个人安装路径为 `~/.claude/skills/blame-me/SKILL.md`。在普通聊天窗口中，也可以打开 [SKILL.md](./SKILL.md)，复制文件开头两行 `---` 分隔符之间的元数据之后的正文，作为新对话的第一条消息。
 
 然后发送你的计划，例如：
 
@@ -15,3 +29,4 @@
 ## 评审结果
 
 讨论结束后，模型会整理《方案决策共识清单》，记录目标、范围、已选方案、选择理由，以及仍需验证的风险和下一步行动。
+
