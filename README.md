@@ -1,5 +1,11 @@
 # blame-me · 中文方案评审 Skill
 
+**中文方案评审 · Design review skill**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，用默认编辑器打开说明。
+
+从 [`SKILL.md`](SKILL.md) 开始。检查技能说明，用一个需求确认每轮只追问一个关键决策。 [协作与版本规范](AGENTS.md)
+
 把产品需求、技术架构或项目计划交给模型，每轮讨论一个影响落地的决策。适合在开工前梳理取舍、约束和待验证的假设。本项目改编自 `grill-me`。
 
 ## 一键安装
